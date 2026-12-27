@@ -1,0 +1,65 @@
+name: Bug 报告
+description: 反馈运行错误、平台解析失效、下载或工作台问题
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！提交前请确保日志与截图中**不包含**任何 Cookie、Token、账号密码或个人隐私路径。
+  - type: dropdown
+    id: component
+    attributes:
+      label: 涉及模块
+      options:
+        - MCP Server
+        - CLI
+        - 本地工作台 (F08) / MV3 剪藏扩展
+        - 视频预览 / 字幕 / 本地 ASR
+        - 高清图片与视频下载
+        - 账号登录 / 运维清理
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 涉及平台
+      options:
+        - 不限 / 本地功能
+        - Bilibili
+        - X (Twitter)
+        - 小红书
+        - YouTube
+        - 抖音
+        - Reddit
+        - Instagram
+        - 知乎
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 执行的命令或 MCP 工具名与参数
+        2. 预期结果
+        3. 实际报错或行为
+    validations:
+      required: true
+  - type: textarea
+    id: env
+    attributes:
+      label: 环境信息
+      placeholder: |
+        - OS: Windows 11 / macOS / Linux
+        - Node.js: v22+
+        - Chrome / FFmpeg / yt-dlp 版本:
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: 脱敏后的错误输出
+      render: text
+    validations:
+      required: false

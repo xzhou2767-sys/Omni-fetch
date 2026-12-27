@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "omni-fetch One-Click Clipper",
+  "version": "1.0.0",
+  "description": "Active-tab only, zero-cookie one-click clipper sending the current page to local 127.0.0.1 F08 workbench.",
+  "permissions": ["activeTab", "storage", "scripting"],
+  "host_permissions": [
+    "http://127.0.0.1/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Clip current page to omni-fetch F08 workbench",
+    "default_popup": "popup.html"
+  }
+}

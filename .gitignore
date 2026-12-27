@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Build & release artifacts
+dist/
+dist-test/
+build/
+artifacts/
+release/
+*.log
+
+# Local caches & browser binaries
+.npm-cache/
+.npm-logs/
+.playwright-browsers/
+
+# Local personal data: profiles, sessions, cookies, cache, downloads
+data/
+.tmp/
+
+# Secrets & env files
+.env
+.env.*
+!.env.example
+
+# Test artifacts
+coverage/
+test-results/
+playwright-report/
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Local git worktrees & optional external binaries/models
+.worktrees/
+.tools/

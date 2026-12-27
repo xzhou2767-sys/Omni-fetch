@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>omni-fetch 一键剪藏</title>
+    <style>
+      body { font-family: system-ui, sans-serif; width: 340px; padding: 12px; margin: 0; font-size: 13px; color: #111827; }
+      label { display: block; margin-top: 8px; font-weight: 600; }
+      input { width: 100%; box-sizing: border-box; padding: 6px; margin-top: 4px; border: 1px solid #d1d5db; border-radius: 4px; }
+      button { margin-top: 10px; padding: 8px 12px; width: 100%; cursor: pointer; border-radius: 4px; border: 1px solid #d1d5db; background: #fff; }
+      button.primary { background: #111827; color: #fff; border-color: #111827; }
+      pre { background: #f3f4f6; padding: 8px; border-radius: 6px; max-height: 160px; overflow: auto; font-size: 11px; white-space: pre-wrap; word-break: break-all; }
+      .muted { font-size: 11px; color: #6b7280; margin-top: 6px; }
+    </style>
+  </head>
+  <body>
+    <strong>omni-fetch 一键剪藏（只读 · activeTab）</strong>
+    <div class="muted" id="ext-origin"></div>
+    <label>工作台 URL（含 #token=...）</label>
+    <input id="workbenchUrl" placeholder="http://127.0.0.1:PORT/#token=..." />
+    <label>或单独填写 Bearer Token</label>
+    <input id="token" type="password" placeholder="可选：覆盖 URL 中的 token" />
+    <button id="save">保存配置</button>
+    <button id="clip" class="primary">剪藏当前页 → F08 工作台</button>
+    <pre id="out">就绪（仅在点击时读取当前标签页可见内容，不读 Cookie）</pre>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Omni Fetch · 内容核验工作台</title>
+<link rel="stylesheet" href="/panel.css">
+<script src="/app.js" defer>
+</script>
+</head>
+<body>
+<header>
+<div>
+<strong>Omni Fetch</strong>
+<span class="muted">内容核验工作台</span>
+</div>
+<button id="theme" type="button">暗室模式</button>
+</header>
+<main>
+<aside>
+<label for="batch">最近抓取批次</label>
+<select id="batch">
+</select>
+<div id="batch-meta" class="muted">
+</div>
+<label for="filter">本地类型筛选 · 零平台请求</label>
+<select id="filter">
+<option value="all">全部</option>
+<option value="video">视频</option>
+<option value="image">图文</option>
+<option value="text">文字 / 长文</option>
+<option value="comment">评论</option>
+<option value="other">非内容位置</option>
+</select>
+<nav id="items" aria-label="原序条目">
+</nav>
+</aside>
+<article>
+<div id="empty">用普通 search / list / detail / comments 抓取后，批次会自动出现在这里。</div>
+<section id="detail" hidden>
+<div class="eyebrow" id="item-meta">
+</div>
+<h1 id="title">
+</h1>
+<div id="author" class="muted">
+</div>
+<p id="body">
+</p>
+<p id="body-state" class="muted">
+</p>
+<div id="images" class="image-grid">
+</div>
+<section id="download-area" hidden>
+<div class="controls">
+<button id="dl-video" type="button" hidden>下载高质量视频</button>
+<button id="dl-image" type="button" hidden>下载原图</button>
+<button id="dl-images" type="button" hidden>下载整组原图</button>
+<button id="dl-cover" type="button" hidden>下载封面图</button>
+<button id="dl-comment-image" type="button" hidden>下载评论配图</button>
+<button id="dl-cancel" type="button" hidden>取消下载</button>
+</div>
+<p id="dl-status" role="status">
+</p>
+<p id="dl-path" class="muted">
+</p>
+</section>
+<dialog id="lightbox">
+<button id="image-close">关闭</button>
+<button id="image-prev">上一张</button>
+<button id="image-next">下一张</button>
+<img id="large-image" alt="放大查看">
+</dialog>
+<div id="comments">
+</div>
+<section id="video-area" hidden>
+<button id="prepare" class="primary">生成全片分镜</button>
+<p id="video-status" role="status">
+</p>
+<img id="overview" alt="覆盖全片的均匀分镜" hidden>
+<div id="frame-buttons">
+</div>
+<img id="precision" alt="原解码精读帧" hidden>
+<video id="player" controls preload="metadata" hidden>
+</video>
+<div class="controls">
+<label>精读秒数 <input id="frame-seconds" type="number" min="0" step="0.1" value="0">
+</label>
+<button id="read-frame">按时间精读</button>
+<button id="asr" hidden>显式运行本地转写</button>
+</div>
+<div id="subtitles">
+</div>
+</section>
+</section>
+<section id="analysis" hidden>
+</section>
+<p id="error" role="alert">
+</p>
+</article>
+</main>
+</body>
+</html>
